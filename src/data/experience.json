@@ -1,0 +1,21 @@
+[
+    {
+      "company":"Information Security Agency",
+      "logo": "https://talent.insa.gov.et/images/logo.png",
+      "position": "Full Stack Developer",
+      "type":"Internship",
+      "duration": "Jan 2024 - Present",
+      "description": "Developing and maintaining web applications using React, Node.js, and MongoDB. Collaborating with cross-functional teams to enhance user experience and application performance."
+
+    },
+    {
+      "company":"Freelancer",
+   
+      "position": "Full Stack Developer",
+      "type":"FreeLance",
+      "duration": "Project-based",
+      "description": "Worked on various freelance projects, including web applications and mobile apps. Utilized React Native for mobile development and Node.js for backend services. Focused on delivering high-quality code and meeting client requirements."
+
+    }
+  ]
+  

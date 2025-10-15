@@ -1,0 +1,7 @@
+{
+    "Frontend": ["React", "Next.js", "TypeScript", "Tailwind CSS", "Redux"],
+    "Backend": ["Node.js", "Express", "Python", "FastAPI", "GraphQL", "REST APIs"],
+    "Database": [ "MongoDB", "Redis", "MySQL", "Prisma", "Supabase"],
+    "DevOps": ["Docker", "Kubernetes", "GitHub Actions"],
+    "Tools": ["Git", "VS Code", "Figma",  "Postman"]
+  }

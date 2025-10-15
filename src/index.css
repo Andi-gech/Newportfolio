@@ -1,0 +1,181 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-terminal-bg: var(--terminal-bg);
+  --color-terminal-text: var(--terminal-text);
+  --color-terminal-prompt: var(--terminal-prompt);
+  --color-terminal-error: var(--terminal-error);
+  --color-terminal-cursor: var(--terminal-cursor);
+
+  --color-vscode-selection: var(--vs-selection);
+  --color-vscode-comment: var(--vs-comment);
+  --color-vscode-keyword: var(--vs-keyword);
+  --color-vscode-string: var(--vs-string);
+  --color-vscode-number: var(--vs-number);
+  --color-vscode-function: var(--vs-function);
+  --color-vscode-variable: var(--vs-variable);
+}
+
+:root {
+  
+  --radius: 0.625rem;
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.145 0 0);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: oklch(0.205 0 0);
+  --primary-foreground: oklch(0.985 0 0);
+  --secondary: oklch(0.97 0 0);
+  --secondary-foreground: oklch(0.205 0 0);
+  --muted: oklch(0.97 0 0);
+  --muted-foreground: oklch(0.556 0 0);
+  --accent: oklch(0.97 0 0);
+  --accent-foreground: oklch(0.205 0 0);
+  --destructive: oklch(0.577 0.245 27.325);
+  --border: oklch(0.922 0 0);
+  --input: oklch(0.922 0 0);
+  --ring: oklch(0.708 0 0);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --sidebar: oklch(0.985 0 0);
+  --sidebar-foreground: oklch(0.145 0 0);
+  --sidebar-primary: oklch(0.205 0 0);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.97 0 0);
+  --sidebar-accent-foreground: oklch(0.205 0 0);
+  --sidebar-border: oklch(0.922 0 0);
+  --sidebar-ring: oklch(0.708 0 0);
+  --terminal-bg: oklch(88.687% 0.00216 14.632);              /* Light background */
+  --terminal-text: oklch(0.15 0 0);             /* Dark text */
+  --terminal-prompt: oklch(0.55 0.18 230);      /* Blue prompt, similar to macOS */
+  --terminal-error: oklch(63.695% 0.24924 30.84);        /* Orange/red for errors */
+  --terminal-cursor: oklch(0.15 0 0);           /* Dark cursor */
+  --vs-selection: oklch(21.766% 0.04593 234.616);         /* Light blue selection */
+  --vs-comment: oklch(0.56 0.02 120);           /* Greenish for comments */
+  --vs-keyword: oklch(0.65 0.18 300);           /* Purple for keywords */
+  --vs-string: oklch(77.731% 0.15946 84.107);             /* Yellow/orange for strings */
+  --vs-number: oklch(62.376% 0.24394 30.861);             /* Orange for numbers */
+  --vs-function: oklch(71.629% 0.16479 240.252);          /* Blue for functions */
+  --vs-variable: oklch(0.35 0.05 150);          /* Teal for variables */
+    
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.205 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.205 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.922 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --border: oklch(1 0 0 / 10%);
+  --input: oklch(1 0 0 / 15%);
+  --ring: oklch(0.556 0 0);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(1 0 0 / 10%);
+  --sidebar-ring: oklch(0.556 0 0);
+  --terminal-bg: oklch(0.145 0 0);
+  --terminal-text: oklch(0.95 0 0);           /* Bright white for terminal text */
+  --terminal-prompt: oklch(0.65 0.18 230);    /* Blue prompt, similar to macOS */
+  --terminal-error: oklch(0.75 0.18 30);      /* Orange/red for errors */
+  --terminal-cursor: oklch(0.985 0 0);
+  --vs-selection: oklch(58.216% 0.10863 223.621); /* selection background */
+  --vs-comment: oklch(0.56 0.02 120); /* greenish for comments */
+  --vs-keyword: oklch(0.65 0.18 300); /* purple for keywords */
+  --vs-string: oklch(0.85 0.18 80); /* yellow/orange for strings */
+  --vs-number: oklch(0.75 0.15 30); /* orange for numbers */
+  --vs-function: oklch(0.65 0.18 230); /* blue for functions */
+  --vs-variable: oklch(0.85 0.05 150); /* teal for variables */
+  
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/30;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Customize the entire scrollbar */
+::-webkit-scrollbar {
+  width: 8px; /* Adjust width as needed */
+}
+
+/* Customize the scrollbar track (the background) */
+::-webkit-scrollbar-track {
+  background-color: #0f0f0f; /* Light gray background */
+}
+
+/* Customize the scrollbar thumb (the draggable part) */
+::-webkit-scrollbar-thumb {
+  background-color: #4b4b4b; /* Darker gray thumb */
+  border-radius: 4px; /* Rounded corners for the thumb */
+}
+
+/* Optional: Add hover effect to the thumb */
+::-webkit-scrollbar-thumb:hover {
+  background-color: #555; /* Darker gray on hover */
+}
