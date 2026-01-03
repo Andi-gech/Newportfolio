@@ -1,29 +1,26 @@
 [
-    {
-      "company":"Information Security Agency",
-      "logo": "https://talent.insa.gov.et/images/logo.png",
-      "position": "Full Stack Developer",
-      "type":"Internship",
-      "duration": "Jan 2024 - Present",
-      "description": "Developing and maintaining web applications using React, Node.js, and MongoDB. Collaborating with cross-functional teams to enhance user experience and application performance."
+  {
+    "company": "Information Security Agency",
+    "logo": "https://talent.insa.gov.et/images/logo.png",
+    "position": "Full Stack Developer",
+    "type": "Internship",
+    "duration": "Jan 2024 - Present",
+    "description": "Developing and maintaining web applications using React, Node.js, and MongoDB. Collaborating with cross-functional teams to enhance user experience and application performance."
+  },
+  {
+    "company": "Freelancer",
 
-    },
-    {
-      "company":"Freelancer",
-   
-      "position": "Full Stack Developer",
-      "type":"FreeLance",
-      "duration": "Project-based",
-      "description": "Worked on various freelance projects, including web applications and mobile apps. Utilized React Native for mobile development and Node.js for backend services. Focused on delivering high-quality code and meeting client requirements."
+    "position": "Full Stack Developer",
+    "type": "FreeLance",
+    "duration": "Project-based",
+    "description": "Worked on various freelance projects, including web applications and mobile apps. Utilized React Native for mobile development and Node.js for backend services. Focused on delivering high-quality code and meeting client requirements."
+  },
+  {
+    "company": "African Leadership accelerator",
+    "logo": "data:image/jpeg;base64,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",
+    "position": "Google Cloud Mentor",
+    "type": "Volunter",
 
-    },
-    {
-      "company":"African Leadership accelerator",
-      "logo": "data:image/jpeg;base64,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",
-      "position": "Google Cloud Mentor",
-      "type":"Volunter",
-     
-      "description": "Developing and maintaining web applications using React, Node.js, and MongoDB. Collaborating with cross-functional teams to enhance user experience and application performance."
-    }
-  ]
-  
+    "description": "Mentoring aspiring developers on Google Cloud technologies, providing guidance on best practices, and assisting with project development to enhance their skills and knowledge in cloud computing."
+  }
+]
