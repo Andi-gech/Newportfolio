@@ -115,9 +115,9 @@ export default function Contact() {
               <p>
                 💼 <strong>Preferred Projects:</strong> Web applications, SaaS platforms, API development
               </p>
-              <p>
+              {/* <p>
                 🌍 <strong>Work Style:</strong> Remote-first, flexible with time zones
-              </p>
+              </p> */}
               <p>
                 ⚡ <strong>Response Time:</strong> Usually within 24 hours
               </p>
