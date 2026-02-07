@@ -30,7 +30,7 @@ export default function About() {
               <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4 text-xs md:text-sm text-muted-foreground mb-4">
                 <div className="flex items-center gap-1">
                   <MapPin className="w-3 h-3 md:w-4 md:h-4" />
-                 Bishoftu ,Ethiopia
+                Ethiopia
                 </div>
                 <div className="flex items-center gap-1">
                   <Calendar className="w-3 h-3 md:w-4 md:h-4" />
