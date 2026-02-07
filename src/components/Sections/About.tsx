@@ -76,7 +76,7 @@ export default function About() {
           <div className="pl-4"><span className="text-vscode-selection">name:</span> <span className="text-vscode-string">"Andualem Getachew"</span>,</div>
           <div className="pl-4"><span className="text-vscode-selection">role:</span> <span className="text-vscode-string">"Full Stack Developer"</span>,</div>
           <div className="pl-4"><span className="text-vscode-selection">experience:</span> <span className="text-vscode-number">2</span>,</div>
-          <div className="pl-4"><span className="text-vscode-selection">location:</span> <span className="text-vscode-string">"Bishoftu, Ethiopia"</span>,</div>
+          <div className="pl-4"><span className="text-vscode-selection">location:</span> <span className="text-vscode-string">"Ethiopia"</span>,</div>
           <div className="pl-4"><span className="text-vscode-selection">passion:</span> [<span className="text-vscode-string">"Innovation"</span>, <span className="text-vscode-string">"Learning"</span>, <span className="text-vscode-string">"User Experience"</span>],</div>
           <div className="pl-4"><span className="text-vscode-selection">currentFocus:</span> <span className="text-vscode-string">"Building scalable web/mobile applications"</span></div>
           <div>{`};`}</div>
